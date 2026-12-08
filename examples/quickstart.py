@@ -3,7 +3,7 @@
     export BEACONLESS_API_KEY=sk_live_...
     python examples/quickstart.py
 
-Docs: https://beaconless-api.pages.dev/api-reference
+Docs: https://developers.agenttailor.co.uk/api-reference
 """
 from beaconless import Client
 

@@ -1,6 +1,6 @@
 """A thin, typed wrapper over the Beaconless REST API.
 
-See https://beaconless-api.pages.dev/api-reference for the full reference:
+See https://developers.agenttailor.co.uk/api-reference for the full reference:
 authentication, GET /events, POST /ingest, error codes.
 """
 from __future__ import annotations

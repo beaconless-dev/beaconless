@@ -14,7 +14,7 @@ keywords = ["telemetry", "api-client", "events", "ingest", "sdk"]
 dependencies = ["requests>=2.28"]
 
 [project.urls]
-Documentation = "https://beaconless-api.pages.dev/api-reference"
+Documentation = "https://developers.agenttailor.co.uk/api-reference"
 Source = "https://github.com/beaconless-dev/beaconless"
 
 [tool.hatch.build.targets.wheel]

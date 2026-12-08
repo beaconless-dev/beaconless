@@ -1,6 +1,6 @@
 """Typed Python client for the Beaconless telemetry API.
 
-Docs: https://beaconless-api.pages.dev/api-reference
+Docs: https://developers.agenttailor.co.uk/api-reference
 """
 from .client import Client, BeaconlessError
 
